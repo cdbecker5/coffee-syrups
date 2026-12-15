@@ -205,7 +205,7 @@ const recipes = [
       "Remove from heat and add vanilla.",
       "Cool and transfer to a clean airtight container."
     ],
-    "storage": "Refrigerate for up to 2 weeks. Shake well. Original cinnamon and vanilla amounts were uncertain; start with 1 teaspoon of each.\nStart with 1–2 tablespoons per coffee or latte. Discard if spoilage develops.",
+    "storage": "Refrigerate for up to 2 weeks. Shake well. Original cinnamon and vanilla amounts were uncertain; start with {3.unit} of each.\nStart with 1–2 tablespoons per coffee or latte. Discard if spoilage develops.",
     "pearls": [],
     "flavor": "warm spice cinnamon caramel"
   },
@@ -411,7 +411,8 @@ const recipes = [
       "Latte",
       "Cold foam",
       "Iced"
-    ]
+    ],
+    "extraBase": "sugar-cookie"
   },
   {
     "id": "sugar-cookie",
@@ -643,7 +644,7 @@ const recipes = [
     ],
     "storage": "Refrigerate for up to 1 week as a conservative estimate. Shake well before using.",
     "pearls": [
-      "Start with ½ teaspoon hazelnut extract and adjust to taste. Dutch-process cocoa powder is recommended for a smoother, richer chocolate flavor."
+      "Start with {4.min} and adjust to taste. Dutch-process cocoa powder is recommended for a smoother, richer chocolate flavor."
     ],
     "flavor": "Nutella inspired chocolate nutty"
   },
@@ -1050,7 +1051,7 @@ const recipes = [
       "Bring to a gentle simmer over medium heat.",
       "Simmer for 5 minutes, stirring frequently.",
       "Remove from heat.",
-      "Add vanilla, salt, and ¼ teaspoon peppermint extract.",
+      "Add vanilla, salt, and {4.min}.",
       "Adjust peppermint extract to taste if necessary.",
       "Cool promptly and transfer to a clean, airtight container."
     ],
