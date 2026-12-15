@@ -61,7 +61,7 @@ function bindRecipe(r){
   const dose='Recommended Dosage: '+size.selectedOptions[0].text
   const [split,label]=r.section||[ingredients.length,'']
   const fields=[
-   [r.kind==='syrup'?'Formulation':'Prescription Ingredients',ingredients.slice(0,split)],
+   ['Formulation',ingredients.slice(0,split)],
    [label,ingredients.slice(split)],
    ['Administration Instructions',steps,'ol'],
    ['Storage Protocol',storage],
