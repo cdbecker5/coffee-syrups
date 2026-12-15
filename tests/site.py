@@ -32,6 +32,7 @@ with sync_playwright() as p:
  assert '36 drinks' in t.inner_text('.count')
  for width in [320,390,768,1280]:
   t.set_viewport_size(dict(width=width,height=820));fits()
+  assert t.inner_text("h1 .byline")=="by 3/4 Dr. Cade" and t.locator(".byline").bounding_box()["height"]<45
  for key,num in [('standard',5),('all',42),('pipeline',6),('trials',25),('off',11),('seasonal',10)]:
   t.click('a[href="#'+key+'"]')
   t.wait_for_selector('.back')

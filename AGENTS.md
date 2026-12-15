@@ -1,6 +1,6 @@
 # The Daily Dose by Cade
 
-Maintain only cdbecker5/coffee-syrups. Keep GitHub Pages at https://cdbecker5.github.io/coffee-syrups/ so printed QR codes continue to work. Keep the EST. 2026 header, by Cade credit, Starbucks copay line, brand statements, footer and satire disclaimer unless Cade requests changes. Use warm cream, caramel, coffee brown and readable mobile-first typography. Keep the feel of a neighborhood café.
+Maintain only cdbecker5/coffee-syrups. Keep GitHub Pages at https://cdbecker5.github.io/coffee-syrups/ so printed QR codes continue to work. Keep the EST. 2026 header, by 3/4 Dr. Cade credit, Starbucks copay line, brand statements, footer and satire disclaimer unless Cade requests changes. Use warm cream, caramel, coffee brown and readable mobile-first typography. Keep the feel of a neighborhood café.
 
 ## Editing the menu
 
