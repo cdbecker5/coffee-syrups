@@ -37,7 +37,7 @@ function recipe(r){
  const syrup=r.kind==='syrup'
  const sizes=syrup?[[0.5,'Half batch'],[1,'Standard batch'],[2,'Double batch']]:[[1,'One serving'],[2,'Two servings']]
  const parent=byId.get(r.parent)
- const related=children(r.id)
+ const related=menuChildren(r.id)
  return `<article class="panel ${r.signature?'signature':''}">
  ${r.signature?`<span class="badge">${signature}</span>`:''}
  <div class="meta">${esc(kind(r))} ${r.season?' · '+r.season:''}</div>
@@ -47,7 +47,7 @@ function recipe(r){
  ${r.extraBase?' + '+link(r.extraBase,byId.get(r.extraBase).name):''}
  <div class="row"><label for="size">Dosage Adjustment</label><select id="size">${sizes.map(([v,l])=>`<option value="${v}" ${v===1?'selected':''}>${l}</option>`).join('')}</select><button id="original">Reset</button></div>
  <div id="body"></div>
- <div class="actions"><button id="save" class="primary">${saveLabel(r.id)}</button><button id="copy">Copy recipe</button><button id="share">Share recipe</button><button id="link">Copy link</button>${related.length?'<button id="collection">Copy with drinks</button><button id="sendAll">Share with drinks</button>':''}</div>
+ <div class="actions"><button id="save" class="primary">${saveLabel(r.id)}</button><button id="copy">Copy recipe</button><button id="share">Share recipe</button><button id="link">Copy link</button>${children(r.id).length?'<button id="collection">Copy with drinks</button><button id="sendAll">Share with drinks</button>':''}</div>
  <div id="feedback" role="status">${storageNotice()}</div>
  ${details("Cade's Clinical Notes",notes(r))}
  </article>

@@ -8,10 +8,14 @@ const guide = {
  'Ingredient Substitutions':'Swap cane and brown sugar one for one by weight for a different molasses note. Steep a split vanilla bean during simmering or add extract off heat. Natural cocoa tastes sharper than Dutch-process. Use food-grade extracts only and start small. Try oat milk for body or decaf espresso for less caffeine, though traces remain. Substituting milk alone does not verify a dairy-free drink. Check every label.'
 }
 const historyEntries = [{
+ date:'2026-12-15',version:'2.1',items:[
+ 'Banana Bread passed Clinical Trials. Explore the other titles in research while their formulations stay under wraps.',
+ 'Find the 1:2 espresso ratio in The Coffee Pharmacopeia.'
+ ]}, {
  date:'2026-12-15',version:'2.0',items:[
  'Banana Bread joins the collection.',
  'Peppermint Mocha enters Clinical Trials.',
- 'Off-Label Brews officially launches. Eleven new standalone drink protocols available.',
+ 'Off-Label Brews officially launches. Eleven standalone drink titles.',
  'Refill My Prescription is now available.',
  'The Research Pipeline opens.',
  'The Coffee Pharmacopeia is available.'
