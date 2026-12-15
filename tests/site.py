@@ -60,6 +60,8 @@ with sync_playwright() as p:
   assert t.inner_text('article h2')==r['name']
   t.set_viewport_size(dict(width=320,height=750));fits()
   t.click('#copy');base=t.evaluate('copied')
+  heading='Formulation' if r['kind']=='syrup' else 'Prescription Ingredients'
+  assert t.locator('#body summary').first.inner_text()==heading and heading in base
   assert r['tagline'] in base and r['name'] in base and t.url in base and '{' not in base
   assert ('UNTESTED' in base)==(r['status']=='trial')
   assert ('Passed Clinical Trials' in base)==(r['status']=='approved')
