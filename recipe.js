@@ -1,5 +1,6 @@
 function fraction(n){
  const parts=['','1/16','⅛','3/16','¼','5/16','⅜','7/16','½','9/16','⅝','11/16','¾','13/16','⅞','15/16']
+ if(!Number.isInteger(n*16))return String(Number(n.toFixed(5)))
  const ticks=Math.round(n*16),whole=Math.floor(ticks/16),part=parts[ticks%16]
  return (whole||'')+(whole&&part.includes('/')?' ':'')+part
 }
@@ -18,6 +19,7 @@ function allergy(r){
  if(/biscoff/.test(text))a.push('Biscoff typically contains wheat and soy.')
  if(/nutella/.test(text))a.push('Nutella contains hazelnuts (tree nuts) and typically soy.')
  if(/almond milk/.test(text))a.push('Contains almonds (tree nuts).')
+ if(/almond extract|hazelnut extract/.test(text))a.push('Tree nut flavoring: verify whether the extract contains actual nuts.')
  if(/extract/.test(text))a.push('Check extract sources for tree nuts, dairy and other allergens.')
  if(/oat milk/.test(text))a.push('Check oats for gluten cross-contact.')
  return [...a,'Verify packaged ingredients, syrups and toppings for milk, nuts, wheat, soy and cross-contact. Swapping milk alone does not guarantee a dairy-free drink.'].join(' ')

@@ -1,0 +1,16 @@
+# The Daily Dose by Cade
+
+Maintain only cdbecker5/coffee-syrups. Keep GitHub Pages at https://cdbecker5.github.io/coffee-syrups/ so printed QR codes continue to work. Keep the EST. 2026 header, by Cade credit, Starbucks copay line, brand statements, footer and satire disclaimer unless Cade requests changes. Use warm cream, caramel, coffee brown and readable mobile-first typography. Keep the feel of a neighborhood café.
+
+## Editing the menu
+
+- Use recipes.js as the single catalog. Never recycle or rename an id. Each hash is a public link and a localStorage key. Use unique names and short italic jokes spanning clinical research, surgery, podiatry and everyday medicine. Keep the satire obvious and avoid real health claims.
+- Keep exact ingredients, ranges, instructions, storage and existing taglines. Add four linked drinks per new syrup unless specified otherwise. Set kind to syrup, drink (parent syrup id), or off (group). Set season independently. Include searchable flavor and tags, distinguishing no added coffee from caffeine-free. List relevant allergens and label checks in recipe.js.
+- Ingredients use qty and optional max in numeric units, plus label. Omit qty for qualitative amounts. In steps, pearls or storage use {0} for the first full ingredient, {0.min} for its lower bound and {0.unit} for a teaspoon quantity. Check halves and doubles. Keep time, temperature, storage and per-beverage recommendations independent of batch size.
+- Phase I development records contain id, name, tagline and status only. Promote in place. Phase II trial is the default for new untested syrups and drinks. Preserve the full scientific experimentation warning including when sharing. It describes flavor only. Phase III approved requires explicit personal confirmation by Cade for each recipe separately. Never infer drink approval from its parent. Legacy pending is unconfirmed. Banana Bread's flavor status covers the flavor alone, not validation of this formulation.
+- Keep Brown Sugar Shaken Espresso first, marked signature and standing. Only feature personal favorites identified by Cade. Optional review fields are date, rating (out of 5), difficulty, milk, temperature, adjustments, repeat (Yes or No), notes. Only enter facts provided by Cade. Maintain actual dated history newest first in guide.js.
+- Use conservative refrigerated estimates, prompt chilling, clean storage, discard guidance and safe cold shaking. Never promise shelf stability, medical benefit or allergen freedom. Check extracts and packaged toppings. Keep all assets local, with no accounts, tracking, paid services or third-party runtime dependencies.
+
+## Delivery
+
+Inspect the current branch and live site. Check git diff and old recipes, run JS syntax checks and serve locally with python -m http.server 8089 --bind 127.0.0.1. Run python tests/site.py from the root with development Playwright and Chromium. Adjust snapshot counts and approval expectations for authorized catalog changes. Check new links, filters, mobile widths, blocked storage, scale math and shared text. Commit in focused stages. Use the existing GitHub workflow, no force pushes. Check Pages deployment and the actual site, including python tests/site.py https://cdbecker5.github.io/coffee-syrups/ when available. Report any verification gaps.

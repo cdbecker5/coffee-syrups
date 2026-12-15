@@ -41,9 +41,9 @@ $('.count').innerHTML=`<span>${syrups.length} syrups</span>•<span>${drinks.len
 const categories={
  all:['All recipes','☰',published],
  standard:['Standard of Care','✓',published.filter(r=>['approved','flavor'].includes(r.status))],
- seasonal:['Seasonal Prescriptions','❄',published.filter(r=>r.season)],
+ seasonal:['Seasonal Prescriptions','❄︎',published.filter(r=>r.season)],
  trials:['Clinical Trials','⚗',published.filter(r=>r.status==='trial')],
- off:['Off-Label Brews','♨',off],
+ off:['Off-Label Brews','♨︎',off],
  refill:['Refill My Prescription','♡'],
  pipeline:['The Research Pipeline','◷',pipeline],
  guide:['The Coffee Pharmacopeia','☕'],
@@ -59,9 +59,9 @@ const selected=new Set()
 choices.innerHTML=Object.keys(filters).filter(k=>published.some(filters[k])).map(k=>`<button aria-pressed="false">${k}</button>`).join('')+
  '<small>Filters combine. No added coffee can still mean caffeine from tea, matcha or cocoa.</small>'
 function searchText(r){
- const base=byId.get(r.parent)
+ const base=byId.get(r.parent),extra=byId.get(r.extraBase)
  return [r.name,kind(r),r.tagline,r.season,r.season?'seasonal holiday':'',r.group?'off-label brews':'',r.flavor,r.tags?.join(' '),statusLabels[r.status],
- ...r.ingredients.map(i=>i.label),base?.flavor,...(base?.ingredients||[]).map(i=>i.label)].join(' ').toLowerCase()
+ ...r.ingredients.map(i=>i.label),base?.flavor,extra?.name,...(extra?.ingredients||[]).map(i=>i.label),...(base?.ingredients||[]).map(i=>i.label)].join(' ').toLowerCase()
 }
 function card(r,hero=false){
  return `<a class="card ${r.signature?'signature':''} ${hero?'hero':''}" href="#${r.id}"><div>
@@ -117,7 +117,7 @@ function render(){
   view.innerHTML='<h2 aria-live="polite">'+(results.length?'Find Your Daily Dose · '+results.length:'No known treatment found.')+'</h2>'+grid(results)
   return
  }
- if(id==='home'){view.innerHTML=home();return}
+ if(id==='home'||id==='browse'){view.innerHTML=home();return}
  const content=r?recipe(r):Object.hasOwn(categories,id)?category(id):'<h2>Error 404: Caffeine deficiency detected.</h2>'
  view.innerHTML='<a class="back" href="#home">← Coffee bar</a> &nbsp; '+link('all','All recipes')+content
  if(r)bindRecipe(r)
@@ -138,6 +138,7 @@ function navigate(){
 window.onhashchange=navigate
 document.addEventListener('click',e=>{
  const a=e.target.closest('a')
+ if(a?.hash==='#browse'){e.preventDefault();input.focus();return}
  if(a&&a.hash===location.hash){e.preventDefault();navigate()}
 })
 $('#filter').onclick=()=>{
